@@ -4,6 +4,13 @@ import { useState } from "react";
 const testimonials = [
   {
     quote:
+      "Shiyas is a reliable and focused developer who understands both technical and business requirements. His work ethic and problem-solving skills made him a valuable contributor to our projects.",
+    author: "Jithin Raj",
+    role: "Manager, UL Technology Solutions",
+    avatar: "/testimonials/jithin.jpeg",
+  },
+  {
+    quote:
       "Shiyas consistently demonstrated strong ownership and attention to detail. His ability to understand requirements quickly and deliver clean, reliable frontend solutions made a real impact on our product quality.",
     author: "Wazeer Ahmed",
     role: "CEO, Oraak Technologies",
@@ -22,13 +29,6 @@ const testimonials = [
     author: "Shyam Kumar",
     role: "Technical Lead, Pearlsoft Technologies",
     avatar: "/testimonials/shyam.jpeg",
-  },
-  {
-    quote:
-      "Shiyas is a reliable and focused developer who understands both technical and business requirements. His work ethic and problem-solving skills made him a valuable contributor to our projects.",
-    author: "Jithin Raj",
-    role: "Manager, UL Technology Solutions",
-    avatar: "/testimonials/jithin.jpeg",
   },
 ];
 
