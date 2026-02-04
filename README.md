@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my projects, skills, and experience as a Full Stack Developer.
 
-🔗 **Live Site:** https://portfolio-m4nkk59wr-mohammed-shiyas-projects-a49c56ab.vercel.app/  
+🔗 **Live Site:** https://portfolio-self-psi-95.vercel.app/
 📧 **Email:** shiyazshan555@gmail.com  
 💼 **LinkedIn:** https://www.linkedin.com/in/mohammed-shiyas/  
 🐙 **GitHub:** https://github.com/Shiyazshan
